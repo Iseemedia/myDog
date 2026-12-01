@@ -6063,6 +6063,22 @@
         "special": "glow"
       },
       "story": "Your dog rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-01T14:51:33.475876",
+      "dna_hash": "0746aa4842f6a4db",
+      "generation": 2,
+      "mutation_count": 170,
+      "rarity_score": 26.666666666666668,
+      "traits": {
+        "body_color": "green",
+        "face_expression": "happy",
+        "accessory": "simple_hat",
+        "pattern": "nebula",
+        "background": "beach",
+        "special": "glow"
+      },
+      "story": "Your dog rested today. No visible changes."
     }
   ]
 }
