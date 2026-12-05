@@ -6111,6 +6111,22 @@
         "special": "glow"
       },
       "story": "Your dog evolved! Changes: body_color: green \u2192 bronze, face_expression: happy \u2192 curious, background: beach \u2192 green_grass"
+    },
+    {
+      "timestamp": "2026-12-05T06:33:03.028280",
+      "dna_hash": "2d14b6a85d6b019c",
+      "generation": 2,
+      "mutation_count": 175,
+      "rarity_score": 20.0,
+      "traits": {
+        "body_color": "bronze",
+        "face_expression": "neutral",
+        "accessory": "simple_hat",
+        "pattern": "nebula",
+        "background": "green_grass",
+        "special": "glow"
+      },
+      "story": "Your dog evolved! Changes: face_expression: curious \u2192 neutral"
     }
   ]
 }
