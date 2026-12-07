@@ -6143,6 +6143,22 @@
         "special": "glow"
       },
       "story": "Your dog evolved! Changes: body_color: bronze \u2192 purple"
+    },
+    {
+      "timestamp": "2026-12-07T06:48:18.222827",
+      "dna_hash": "308dd34abd3d7108",
+      "generation": 2,
+      "mutation_count": 177,
+      "rarity_score": 25.0,
+      "traits": {
+        "body_color": "purple",
+        "face_expression": "neutral",
+        "accessory": "simple_hat",
+        "pattern": "nebula",
+        "background": "green_grass",
+        "special": "glow"
+      },
+      "story": "Your dog rested today. No visible changes."
     }
   ]
 }
