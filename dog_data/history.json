@@ -6191,6 +6191,22 @@
         "special": "glow"
       },
       "story": "Your dog evolved! Changes: accessory: simple_hat \u2192 bow, background: green_grass \u2192 white"
+    },
+    {
+      "timestamp": "2026-12-10T13:29:39.809770",
+      "dna_hash": "ff0e1f29a564e827",
+      "generation": 2,
+      "mutation_count": 179,
+      "rarity_score": 25.0,
+      "traits": {
+        "body_color": "purple",
+        "face_expression": "neutral",
+        "accessory": "bow",
+        "pattern": "nebula",
+        "background": "white",
+        "special": "glow"
+      },
+      "story": "Your dog rested today. No visible changes."
     }
   ]
 }
