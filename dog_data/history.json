@@ -6319,6 +6319,22 @@
         "special": "glow"
       },
       "story": "Your dog evolved! Changes: body_color: purple \u2192 pink"
+    },
+    {
+      "timestamp": "2026-12-18T04:22:48.667262",
+      "dna_hash": "9b9c373bdf282ccc",
+      "generation": 2,
+      "mutation_count": 185,
+      "rarity_score": 25.0,
+      "traits": {
+        "body_color": "pink",
+        "face_expression": "neutral",
+        "accessory": "bandana",
+        "pattern": "nebula",
+        "background": "white",
+        "special": "glow"
+      },
+      "story": "Your dog evolved! Changes: accessory: bow \u2192 bandana"
     }
   ]
 }
