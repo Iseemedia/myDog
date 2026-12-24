@@ -6415,6 +6415,22 @@
         "special": "shadow"
       },
       "story": "Your dog evolved! Changes: face_expression: neutral \u2192 curious, special: sparkles \u2192 shadow"
+    },
+    {
+      "timestamp": "2026-12-24T05:14:56.309469",
+      "dna_hash": "071b441c9aea0445",
+      "generation": 2,
+      "mutation_count": 189,
+      "rarity_score": 26.666666666666668,
+      "traits": {
+        "body_color": "pink",
+        "face_expression": "curious",
+        "accessory": "bandana",
+        "pattern": "nebula",
+        "background": "beach",
+        "special": "shadow"
+      },
+      "story": "Your dog rested today. No visible changes."
     }
   ]
 }
