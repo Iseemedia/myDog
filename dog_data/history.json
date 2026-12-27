@@ -6463,6 +6463,22 @@
         "special": "shadow"
       },
       "story": "Your dog rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-27T04:45:42.860936",
+      "dna_hash": "4ba186f7bde5fba2",
+      "generation": 2,
+      "mutation_count": 190,
+      "rarity_score": 26.666666666666668,
+      "traits": {
+        "body_color": "pink",
+        "face_expression": "sleepy",
+        "accessory": "bandana",
+        "pattern": "nebula",
+        "background": "beach",
+        "special": "shadow"
+      },
+      "story": "Your dog evolved! Changes: face_expression: curious \u2192 sleepy"
     }
   ]
 }
